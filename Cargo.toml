@@ -1,0 +1,8 @@
+[package]
+name = "fc3s-sim"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "0.4"
+cpal = "0.15"
